@@ -13,11 +13,13 @@
   <a href="mailto:nachocarignano@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## 👋 Sobre mí
+---
 
 Soy desarrollador full stack de Rosario, Argentina, y estudiante avanzado de Ingeniería en Sistemas Informáticos en la UAI. Desarrollo aplicaciones web y de escritorio de punta a punta, desde la base de datos y la API hasta la interfaz, principalmente con **C# / .NET** y **TypeScript / React / Node.js**.
 
 Fundé **TapTrack**, donde integré APIs externas e inteligencia artificial para automatizar el análisis de reseñas de comercios. Me interesan sobre todo el desarrollo backend, la arquitectura de software, los datos y la seguridad. Tengo inglés B2 (Cambridge B2 First) y trabajé cinco meses atendiendo clientes en Estados Unidos.
+
+---
 
 ## 🚀 Proyectos destacados
 
@@ -57,46 +59,71 @@ Dos proyectos académicos que resuelven el mismo negocio desde ángulos distinto
 | **Tecnologías** | `.NET 9` `ASP.NET Core` `Blazor` `SQL Server` | `.NET 8` `WinForms` `EF Core` `SQL Server` |
 | **Código** | [Proyecto_BDA](https://github.com/I-Carignano/Proyecto_BDA) | [ProyectoIDS](https://github.com/I-Carignano/ProyectoIDS) |
 
-### 🧩 Más proyectos
+### 📚 Biblioteca · Préstamos de libros
 
-- 📚 **[Biblioteca](https://github.com/I-Carignano/Trabajo_MYDW):** préstamos de libros con catálogo público y panel de administración. Una operación atómica en MongoDB evita que dos personas se lleven el último ejemplar. `TypeScript` `React` `Express` `MongoDB`
-- ⚽ **[Futbolle](https://github.com/I-Carignano/Trabajo_Futbolle):** juego tipo Wordle para adivinar futbolistas, en JavaScript puro. [Jugar](https://i-carignano.github.io/Trabajo_Futbolle/)
+Catálogo público, préstamos y devoluciones, y panel de administración. Una operación atómica en MongoDB evita que dos personas se lleven el último ejemplar.
+
+<img src="https://skillicons.dev/icons?i=ts,react,tailwind,nodejs,express,mongodb&theme=dark" height="32" alt="TypeScript, React, Tailwind CSS, Node.js, Express y MongoDB" />
+
+**[Código](https://github.com/I-Carignano/Trabajo_MYDW)**
+
+### ⚽ Futbolle · Juego web
+
+Juego tipo Wordle para adivinar futbolistas comparando sus atributos. Tiene tres niveles de dificultad, pistas progresivas, historial de partidas y sonidos generados en el navegador.
+
+<img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" height="32" alt="JavaScript, HTML y CSS" />
+
+**[Jugar](https://i-carignano.github.io/Trabajo_Futbolle/)** · **[Código](https://github.com/I-Carignano/Trabajo_Futbolle)**
+
+---
+
+<div align="center">
 
 ## ⚡ Tecnologías
 
-<table align="center">
-  <tr>
-    <td align="right"><b>Lenguajes</b></td>
-    <td><img src="https://skillicons.dev/icons?i=cs,ts,js,html,css&theme=dark" height="40" alt="C#, TypeScript, JavaScript, HTML y CSS" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=dotnet,nodejs,express&theme=dark" height="40" alt=".NET, Node.js y Express" /> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="Entity Framework Core" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Frontend y escritorio</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=dark" height="40" alt="React, Next.js, Redux Toolkit y Tailwind CSS" /> <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" height="28" alt="Blazor" /> <img src="https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge" height="28" alt="Windows Forms" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Bases de datos</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase&theme=dark" height="40" alt="MongoDB, PostgreSQL y Supabase" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" height="28" alt="SQL Server" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Herramientas</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,postman,visualstudio,vscode&theme=dark" height="40" alt="Git, GitHub, GitHub Actions, Vercel, Postman, Visual Studio y VS Code" /></td>
-  </tr>
-</table>
+### 🧠 Lenguajes
+
+<img src="https://skillicons.dev/icons?i=cs,ts,js,html,css&theme=dark" height="48" alt="C#, TypeScript, JavaScript, HTML y CSS" />
+
+### ⚙️ Backend
+
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express&theme=dark" height="48" alt=".NET, Node.js y Express" />
+
+<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="Entity Framework Core" />
+
+### 🎨 Frontend y escritorio
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=dark" height="48" alt="React, Next.js, Redux Toolkit y Tailwind CSS" />
+
+<img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" height="28" alt="Blazor" /> <img src="https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge" height="28" alt="Windows Forms" />
+
+### 🗄️ Bases de datos
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase&theme=dark" height="48" alt="MongoDB, PostgreSQL y Supabase" />
+
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" height="28" alt="SQL Server" />
+
+### 🛠️ Herramientas
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,postman,visualstudio,vscode&theme=dark" height="48" alt="Git, GitHub, GitHub Actions, Vercel, Postman, Visual Studio y VS Code" />
+
+</div>
+
+---
+
+<div align="center">
 
 ## 📬 Contacto
 
-<p align="center">
-  ¿Buscás un desarrollador o querés charlar sobre un proyecto?<br />
-  Escribime por <a href="https://www.linkedin.com/in/ignacio-carignano/">LinkedIn</a> o por <a href="mailto:nachocarignano@gmail.com">correo</a>.
-</p>
+¿Buscás un desarrollador o querés charlar sobre un proyecto? Escribime.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=I-Carignano&style=for-the-badge&color=2F81F7&label=VISITAS" alt="Visitas al perfil" />
-</p>
+<a href="https://www.linkedin.com/in/ignacio-carignano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:nachocarignano@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://i-carignano.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=I-Carignano&style=for-the-badge&color=2F81F7&label=VISITAS" alt="Visitas al perfil" />
+
+</div>
 
 <img
   width="100%"
