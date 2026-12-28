@@ -2,81 +2,104 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;C%23+%C2%B7+.NET+%C2%B7+TypeScript+%C2%B7+React;AI+Integration+and+Process+Automation;Founder+of+TapTrack"
-    alt="Full Stack Developer. C#, .NET, TypeScript and React. AI integration and process automation. Founder of TapTrack."
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Desarrollador+Full+Stack;C%23+%C2%B7+.NET+%C2%B7+TypeScript+%C2%B7+React;Integraci%C3%B3n+de+IA+y+automatizaci%C3%B3n;Fundador+de+TapTrack"
+    alt="Desarrollador Full Stack. C#, .NET, TypeScript y React. Integración de IA y automatización. Fundador de TapTrack."
   />
 </p>
 
 <p align="center">
   <a href="https://i-carignano.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ignacio-carignano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:nachocarignano@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:nachocarignano@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## About me
+## 👋 Sobre mí
 
-I'm a full stack developer from Rosario, Argentina, and an advanced Computer Systems Engineering student at UAI. I build web and desktop applications end to end, from the database and the API to the interface, working mainly with **C# / .NET** and **TypeScript / React / Node.js**.
+Soy desarrollador full stack de Rosario, Argentina, y estudiante avanzado de Ingeniería en Sistemas Informáticos en la UAI. Desarrollo aplicaciones web y de escritorio de punta a punta, desde la base de datos y la API hasta la interfaz, principalmente con **C# / .NET** y **TypeScript / React / Node.js**.
 
-I founded **TapTrack**, where I integrated external APIs and AI to automate review analysis for local businesses. I'm especially interested in backend development, software architecture, data and security. I speak English at B2 level (Cambridge B2 First) and spent five months working with customers in the United States.
+Fundé **TapTrack**, donde integré APIs externas e inteligencia artificial para automatizar el análisis de reseñas de comercios. Me interesan sobre todo el desarrollo backend, la arquitectura de software, los datos y la seguridad. Tengo inglés B2 (Cambridge B2 First) y trabajé cinco meses atendiendo clientes en Estados Unidos.
 
-## Featured projects
+## 🚀 Proyectos destacados
 
-### TapTrack · Commercial product
+### 📲 TapTrack · Producto comercial propio
 
-Online reputation platform for local businesses, built around NFC and QR plaques that take customers to the review page. I designed and developed both applications:
+Plataforma de reputación online para comercios, con placas NFC y QR que llevan al cliente a dejar su reseña. Diseñé y desarrollé las dos aplicaciones:
 
-- **Web portal:** admin panel for businesses, branches and plaques, with data separated per client. It records each plaque's usage and lets you change its destination without replacing the device.
-- **Internal desktop app:** syncs reviews through Google APIs, classifies comments by topic and sentiment with the Claude API, then generates PDF reports and emails them automatically.
+- **Portal web:** panel de administración de comercios, sucursales y placas, con datos separados por cliente. Registra el uso de cada placa y permite cambiar su destino sin reemplazar el dispositivo.
+- **Aplicación interna de escritorio:** sincroniza reseñas con las APIs de Google, clasifica los comentarios por tema y sentimiento con la API de Claude, genera informes en PDF y los envía por correo automáticamente.
 
-`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `C#` `.NET 10` `WinForms` `EF Core` `SQL Server`
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,supabase,postgres,cs,dotnet&theme=dark" height="32" alt="Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, C# y .NET" />
 
-**[Live demo](https://demo.taptrack.com.ar/)** · **[Website](https://taptrack.com.ar/)** · <sub>Private source code</sub>
+**[Ver demo](https://demo.taptrack.com.ar/)** · **[Sitio web](https://taptrack.com.ar/)** · <sub>Código privado</sub>
 
-### CineBox · Movie and series platform
+### 🎬 CineBox · Plataforma de películas y series
 
-<a href="https://github.com/I-Carignano/CineBox"><img src="https://raw.githubusercontent.com/I-Carignano/CineBox/main/docs/capturas/01-inicio.webp" alt="CineBox home page" width="100%" /></a>
+<a href="https://github.com/I-Carignano/CineBox"><img src="https://raw.githubusercontent.com/I-Carignano/CineBox/main/docs/capturas/01-inicio.webp" alt="Inicio de CineBox" width="100%" /></a>
 
-Full stack app to discover, rate and organize movies and series, with a catalog of more than 2,500 titles.
+Aplicación full stack para descubrir, calificar y organizar películas y series, con un catálogo de más de 2.500 títulos.
 
-- **AI assistant** that queries the app's own database through read-only tools and never accesses another user's data.
-- **Recommendation engine** that explains each suggestion, calculated from the user's ratings without an LLM.
-- **Roles and permissions** enforced in the backend, sign-in with Google and GitHub, and a full admin panel.
+- **Asistente con IA** que consulta la base de la aplicación con herramientas de solo lectura y nunca accede a datos de otro usuario.
+- **Recomendaciones** que explican el motivo de cada sugerencia, calculadas a partir de las calificaciones del usuario.
+- **Roles y permisos** aplicados en el backend, ingreso con Google y GitHub, y panel de administración completo.
 
-`TypeScript` `React` `Redux Toolkit` `Node.js` `Express` `MongoDB` `Better Auth` `Groq API`
+<img src="https://skillicons.dev/icons?i=react,redux,ts,tailwind,nodejs,express,mongodb&theme=dark" height="32" alt="React, Redux Toolkit, TypeScript, Tailwind CSS, Node.js, Express y MongoDB" />
 
-**[Live demo](https://tp2-peliculas.onrender.com)** · **[Source code](https://github.com/I-Carignano/CineBox)** · **[API docs](https://tp2-peliculas.onrender.com/api/docs)** · <sub>Free hosting: the first load can take about 50 seconds</sub>
+**[Ver demo](https://tp2-peliculas.onrender.com)** · **[Código](https://github.com/I-Carignano/CineBox)** · **[Documentación de la API](https://tp2-peliculas.onrender.com/api/docs)** · <sub>Hosting gratuito: la primera carga puede tardar unos 50 segundos</sub>
 
-### VitaStays · Cabin complex management
+### 🏡 VitaStays · Gestión de un complejo de cabañas
 
-Two academic projects that solve the same business from different angles.
+Dos proyectos académicos que resuelven el mismo negocio desde ángulos distintos.
 
-| | Web | Desktop |
+| | 🌐 Web | 🖥️ Escritorio |
 |---|---|---|
-| **What it does** | Reservations, cancellations and an occupancy dashboard that compares each cabin with its targets | Reservations, services, maintenance, staff, and PDF and Excel reports |
-| **Highlights** | Layered REST API, JWT authentication and role-based access | Group permissions, audit log and password recovery by email |
-| **Stack** | `.NET 9` `ASP.NET Core` `Blazor` `SQL Server` | `.NET 8` `WinForms` `EF Core` `SQL Server` |
-| **Code** | [Proyecto_BDA](https://github.com/I-Carignano/Proyecto_BDA) | [ProyectoIDS](https://github.com/I-Carignano/ProyectoIDS) |
+| **Qué hace** | Reservas, cancelaciones y un tablero que compara la ocupación de cada cabaña con sus objetivos | Reservas, servicios, mantenimiento, empleados e informes en PDF y Excel |
+| **Destacado** | API REST en capas, autenticación JWT y acceso por roles | Permisos por grupo, auditoría y recuperación de contraseña por correo |
+| **Tecnologías** | `.NET 9` `ASP.NET Core` `Blazor` `SQL Server` | `.NET 8` `WinForms` `EF Core` `SQL Server` |
+| **Código** | [Proyecto_BDA](https://github.com/I-Carignano/Proyecto_BDA) | [ProyectoIDS](https://github.com/I-Carignano/ProyectoIDS) |
 
-### More projects
+### 🧩 Más proyectos
 
-- **[Library](https://github.com/I-Carignano/Trabajo_MYDW):** book loans with a public catalog and an admin panel. An atomic MongoDB operation prevents two people from borrowing the last copy. `TypeScript` `React` `Express` `MongoDB`
-- **[Futbolle](https://github.com/I-Carignano/Trabajo_Futbolle):** Wordle-style football guessing game in vanilla JavaScript. [Play it here](https://i-carignano.github.io/Trabajo_Futbolle/).
+- 📚 **[Biblioteca](https://github.com/I-Carignano/Trabajo_MYDW):** préstamos de libros con catálogo público y panel de administración. Una operación atómica en MongoDB evita que dos personas se lleven el último ejemplar. `TypeScript` `React` `Express` `MongoDB`
+- ⚽ **[Futbolle](https://github.com/I-Carignano/Trabajo_Futbolle):** juego tipo Wordle para adivinar futbolistas, en JavaScript puro. [Jugar](https://i-carignano.github.io/Trabajo_Futbolle/)
 
-## Tech stack
+## ⚡ Tecnologías
+
+<table align="center">
+  <tr>
+    <td align="right"><b>Lenguajes</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cs,ts,js,html,css&theme=dark" height="40" alt="C#, TypeScript, JavaScript, HTML y CSS" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=dotnet,nodejs,express&theme=dark" height="40" alt=".NET, Node.js y Express" /> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="Entity Framework Core" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend y escritorio</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=dark" height="40" alt="React, Next.js, Redux Toolkit y Tailwind CSS" /> <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" height="28" alt="Blazor" /> <img src="https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge" height="28" alt="Windows Forms" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Bases de datos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase&theme=dark" height="40" alt="MongoDB, PostgreSQL y Supabase" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" height="28" alt="SQL Server" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Herramientas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,postman,visualstudio,vscode&theme=dark" height="40" alt="Git, GitHub, GitHub Actions, Vercel, Postman, Visual Studio y VS Code" /></td>
+  </tr>
+</table>
+
+## 📬 Contacto
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,nextjs,nodejs,express,tailwind,mongodb,postgres,git&theme=dark" alt="C#, .NET, TypeScript, React, Next.js, Node.js, Express, Tailwind CSS, MongoDB, PostgreSQL and Git" />
+  ¿Buscás un desarrollador o querés charlar sobre un proyecto?<br />
+  Escribime por <a href="https://www.linkedin.com/in/ignacio-carignano/">LinkedIn</a> o por <a href="mailto:nachocarignano@gmail.com">correo</a>.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
-  <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" alt="Blazor" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://komarev.com/ghpvc/?username=I-Carignano&style=for-the-badge&color=2F81F7&label=VISITAS" alt="Visitas al perfil" />
 </p>
 
----
-
-<p align="center">
-  Looking for a developer? <a href="https://www.linkedin.com/in/ignacio-carignano/">Message me on LinkedIn</a> or <a href="mailto:nachocarignano@gmail.com">send me an email</a>.
-</p>
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,50:6F42C1,100:00B4D8&height=120&section=footer&animation=fadeIn"
+  alt=""
+/>
